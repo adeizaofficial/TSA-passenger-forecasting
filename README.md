@@ -6,9 +6,9 @@ We forecast the national number of passengers screened at US TSA checkpoints for
 out-of-sample forecasts (101 origins, 1 Jan 2024 to 27 Sep 2026, horizons 1 to 30 days) whether a machine-learning or a classical
 model beats the 364-day seasonal-naive benchmark.
 
-**Run it:** open `notebooks/TSA_forecasting_Group_B.ipynb` in Google Colab (set `REPO_URL` in the first code cell once the repo is public)
+**Run it:** open `notebooks/TSA_forecasting_Group_B.ipynb` in Google Colab (REPO_URL: "https://github.com/adeizaofficial/tsa-passenger-forecasting")
 and choose *Runtime > Restart session and run all*. It installs nothing and takes about 2 to 5 minutes.
-Colab link: `https://colab.research.google.com/github/<GROUP-GITHUB-USER>/tsa-passenger-forecasting/blob/main/notebooks/TSA_forecasting_Group_B.ipynb`
+Colab link: `https://colab.research.google.com/github/adeizaofficial/tsa-passenger-forecasting/blob/main/notebooks/TSA_forecasting_Group_B.ipynb`
 
 ## Main result (all 30 horizons pooled)
 
