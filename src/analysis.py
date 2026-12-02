@@ -1,6 +1,13 @@
+
+analysis.py
+100%
 """analysis.py - tables and figures for the rolling-origin evaluation (uses the long backtest table from tsa_forecast.run_backtest)."""
 import numpy as np, pandas as pd
-import matplotlib; matplotlib.use("Agg")
+import matplotlib
+try:                                   # inside Jupyter/Colab keep the inline backend so plots display
+    get_ipython()                      # noqa: F821
+except NameError:                      # plain scripts: draw off-screen and only save files
+    matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import tsa_forecast as tf
 
@@ -131,3 +138,4 @@ def fig_forecast(y: pd.Series, f: dict, hist_days=45):
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%d %b")); ax.xaxis.set_major_locator(mdates.WeekdayLocator(byweekday=0, interval=2))
     ax.set_ylabel("Passengers (millions/day)"); ax.legend(fontsize=6.8, ncol=2, frameon=False, loc="lower left"); ax.set_title("30-day-ahead forecast from 5 Nov 2026 (6 Nov to 5 Dec 2026)")
     fig.tight_layout(); return fig
+Displaying analysis.py.
