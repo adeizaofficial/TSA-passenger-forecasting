@@ -1,0 +1,7 @@
+Model,MAE,MAPE %,MASE,MAE vs benchmark,80% coverage %,mean width % of actual,bias (actual - fc)
+"Seasonal naive (364 d), benchmark",111888,4.59,0.875,0.0%,71.0,10.6,39908
+Seasonal naive (7 d),191198,8.15,1.495,70.9%,79.4,24.6,4858
+Growth-adjusted seasonal naive,91057,3.84,0.712,-18.6%,81.0,10.2,-6816
+Regression + AR errors (classical),130157,5.56,1.018,16.3%,79.1,16.8,-22606
+Gradient boosting (ML),95688,4.07,0.748,-14.5%,71.7,10.3,-7595
+"Gradient boosting, calibrated intervals",95688,4.07,0.748,-14.5%,76.2,12.3,-7595

@@ -1,0 +1,6 @@
+A,B,mean MAE diff (A - B),95% CI low,95% CI high,share of origins A better
+Growth-adjusted seasonal naive,"Seasonal naive (364 d), benchmark",-20831,-35748,-7657,0.68
+Gradient boosting (ML),"Seasonal naive (364 d), benchmark",-16200,-34277,-3554,0.61
+Regression + AR errors (classical),"Seasonal naive (364 d), benchmark",18269,-4655,38558,0.35
+Seasonal naive (7 d),"Seasonal naive (364 d), benchmark",79310,48999,106946,0.26
+Gradient boosting (ML),Growth-adjusted seasonal naive,4631,-1780,10418,0.49
